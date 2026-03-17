@@ -2,7 +2,7 @@
  * Seed script: 20 demo students, 10 demo companies, 20 extra coding problems
  * Run: node scripts/seed_demo.js
  */
-const bcrypt = require('bcrypt');
+const bcrypt = require('bcryptjs');
 const db = require('../db');
 
 const PASS_HASH = bcrypt.hashSync('demo123', 10);
